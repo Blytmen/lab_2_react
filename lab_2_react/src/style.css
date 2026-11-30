@@ -1,0 +1,389 @@
+/* Загальні налаштування */
+body {
+    font-family: sans-serif;
+    background-color: #f0f4f8;
+    color: #2d3748;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Верхні блоки */
+header,
+nav {
+    max-width: 1000px;
+    margin: 0 auto 15px auto;
+    background-color: #ffffff;
+    border-left: 5px solid #3182ce;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+/* Заголовок резюме */
+header h1 {
+    font-size: 26px;
+}
+
+/* Ім'я */
+nav h2 {
+    font-size: 20px;
+}
+
+/* Основний контейнер */
+.wrapper {
+    display: flex;
+    gap: 15px;
+    max-width: 1000px;
+    margin: 0 auto 15px auto;
+    align-items: flex-start;
+}
+
+/* Ліва колонка - навички */
+aside {
+    flex: 1;
+    background-color: #ebf8ff;
+    border-left: 5px solid #4299e1;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    min-width: 200px;
+    box-sizing: border-box;
+}
+
+/* Права колонка - освіта та курси */
+main {
+    flex: 3;
+    background-color: #ffffff;
+    border-left: 5px solid #2b6cb0;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+}
+
+/* Блоки інформації */
+article {
+    background-color: #f7fafc;
+    border: 1px solid #e2e8f0;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+/* Досягнення та курси */
+section {
+    background-color: #edf2f7;
+    border: 1px dashed #cbd5e0;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+/* Заголовки */
+h1,
+h2,
+h3 {
+    color: #2b6cb0;
+    margin: 0 0 10px 0;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+h3 {
+    font-size: 16px;
+}
+
+/* Списки */
+ol {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-left: 20px;
+}
+
+/* Посилання */
+a {
+    color: #3182ce;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Нижній блок */
+footer {
+    max-width: 1000px;
+    margin: 15px auto 0 auto;
+    background-color: #ffffff;
+    text-align: center;
+    border-left: none;
+    font-size: 13px;
+    color: #718096;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Адаптація для телефонів */
+@media (max-width: 700px) {
+    .wrapper {
+        flex-direction: column;
+    }
+
+    aside,
+    main {
+        width: 100%;
+        min-width: 0;
+    }
+}
+/* Вирівнювання тексту зліва */
+aside,
+main,
+article,
+section {
+    text-align: left !important;
+}
+
+/* Вирівнювання списків */
+ol {
+    text-align: left !important;
+    padding-left: 25px;
+}
+
+/* Заголовки всередині колонок */
+aside h2,
+aside h3,
+main h2,
+main h3 {
+    text-align: left !important;
+}
+
+/* Центрування тільки верхніх заголовків */
+header,
+nav,
+footer {
+    text-align: center;
+}
+
+.modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 999;
+}
+
+.modal-content {
+  background: white;
+  width: 90%;
+  max-width: 450px;
+  margin: 100px auto;
+  padding: 25px;
+  border-radius: 12px;
+  position: relative;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #888;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#comments-section {
+    max-width: 1000px;
+    margin: 15px auto;
+    box-sizing: border-box;
+}
+
+
+/* Затемнений фон */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 999;
+    
+    justify-content: center;
+    align-items: center;
+}
+
+/* Відображення вікна */
+.modal-overlay.active {
+    display: flex;
+}
+
+/* Біле модальне вікно */
+.modal-content {
+    background: white;
+    width: 90%;
+    max-width: 450px;
+    padding: 12px;
+    border-radius: 8px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    box-sizing: border-box;
+}
+
+/* Заголовок */
+.modal-content h3 {
+    color: #337ab7;
+    font-size: 14px;
+    margin: 0 0 8px 0;
+}
+
+/* Кнопка закриття */
+.close-btn {
+    position: absolute;
+    top: 7px;
+    right: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    color: #888;
+}
+
+.close-btn:hover {
+    color: black;
+}
+
+/* Поля форми */
+.form-group {
+    margin-bottom: 8px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 7px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    box-sizing: border-box;
+    font-size: 12px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* Кнопка відправлення */
+.submit-btn {
+    width: 100%;
+    padding: 9px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.submit-btn:hover {
+    background: #0056b3;
+}
+
+body.dark-theme {
+    background-color: #020c1b !important;
+    color: #cbd5e1 !important;
+}
+
+body.dark-theme header,
+body.dark-theme nav,
+body.dark-theme footer,
+body.dark-theme aside,
+body.dark-theme main,
+body.dark-theme article,
+body.dark-theme section,
+body.dark-theme .modal-content,
+body.dark-theme #comments-container div,
+body.dark-theme [style*="background-color: white"],
+body.dark-theme [style*="background: white"],
+body.dark-theme [style*="background-color: rgb(255, 255, 255)"] {
+    background-color: #0a192f !important;
+    color: #e2e8f0 !important;
+    border: 1px solid #1e293b !important;
+    border-left: 5px solid #64ffda !important;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5) !important;
+}
+
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h3,
+body.dark-theme h4,
+body.dark-theme strong,
+body.dark-theme a {
+    color: #64ffda !important;
+}
+
+body.dark-theme p,
+body.dark-theme li,
+body.dark-theme span,
+body.dark-theme label {
+    color: #94a3b8 !important;
+}
+
+body.dark-theme input,
+body.dark-theme textarea {
+    background-color: #020c1b !important;
+    color: #e2e8f0 !important;
+    border: 1px solid #1e293b !important;
+}
+
+#theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1001;
+    padding: 10px 15px;
+    background-color: #3182ce;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}

@@ -1,68 +1,124 @@
-<!DOCTYPE HTML>
+
+<!DOCTYPE html>
 <html>
 <head>
     <title>lab_2</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <header>
-        <center><h1>Резюме</h1></center>
+        <h1>Резюме</h1>
     </header>
 
     <nav>
-        <center><h2>Пілянський Владислав Миколайович</h2></center>
+        <h2>Пілянський Владислав Миколайович</h2>
     </nav>
 
-    <aside>
-        <h2>Навички</h2>
-        <h3>Hard Skills</h3>
-        <ol>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>Python</li>
-        </ol>
+    <div class="wrapper">
 
-        <h3>Soft Skills</h3>
-        <ol>
-            <li>Командна робота</li>
-            <li>Швидке навчання</li>
-            <li>Відповідальність</li>
-        </ol>
-    </aside>
+        <aside>
+            <h2>Навички</h2>
 
-    <main>
-        <article>
-            <h2>Освіта</h2>
-            <h3>2021-2023 ФКІТ НУЛП</h3>
+            <h3>Hard Skills</h3>
             <ol>
-                <li>Комп'ютерна інженерія</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Python</li>
             </ol>
-            <h3>2023-2027 НУ ЛП</h3>
+
+            <h3>Soft Skills</h3>
             <ol>
-                <li>Кібербезпека та захист інформації</li>
+                <li>Командна робота</li>
+                <li>Швидке навчання</li>
+                <li>Відповідальність</li>
             </ol>
+        </aside>
+
+        <main>
+            <article>
+                <h2>Освіта</h2>
+
+                <h3>2023-2027 НУ ЛП</h3>
+                <ol>
+                    <li>Кібербезпека та захист інформації</li>
+                </ol>
+
+                <section>
+                    <h2>Досягнення</h2>
+                    <p>
+                        Маю базові знання у сфері кібербезпеки,
+                        знайомий з основними поняттями, методами захисту інформації.
+                        <br>
+                        Відповідальний, уважний до деталей,
+                        готовий постійно навчатися та вдосконалюватися у професійній сфері.
+                    </p>
+                </section>
+            </article>
 
             <section>
-                <h2>Досягнення</h2>
-                <p>
-                    Маю базові знання у сфері кібербезпеки,
-                    знайомий з основними поняттями, методами захисту інформації.
-                    <br> Відповідальний, уважний до деталей,
-                    готовий постійно навчатися та вдосконалюватися у професійній сфері.
-                    
-                </p>
+                <h2>Останні пройдені курси</h2>
+                <a href="https://apps.prometheus.org.ua/learning/course/course-v1:MINZMIN+ISWT101+2023_T2/home">
+                    Безпека в інтернеті
+                </a>
             </section>
-        </article>
+        </main>
 
-        <section>
-            <h2>Останні пройдені курси</h2>
-            <a href="https://apps.prometheus.org.ua/learning/course/course-v1:MINZMIN+ISWT101+2023_T2/home">Безпека в інтернеті</a>
-        </section>
-    </main>
+    </div>
 
-    <footer>
-        <center><h6>Дата останнього оновлення: 16.05.2026 о 23:20</h6></center>
-    </footer>
+    <section id="comments-section">
+        <h2>Відгуки попередніх роботодавців</h2>
+
+        <div id="comments-container">
+            <p>Завантаження відгуків...</p>
+        </div>
+    </section>
+
+    <!-- Модальне вікно зворотного зв'язку -->
+    <div id="feedbackModal" class="modal-overlay">
+
+        <div class="modal-content">
+
+            <span class="close-btn">&times;</span>
+
+            <h3>Зворотній зв'язок</h3>
+
+            <form action="https://formspree.io/f/xoedrkzv"
+                  method="POST" id="feedbackForm">
+
+                <div class="form-group">
+                    <label>Ім'я:</label>
+                    <input type="text" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email:</label>
+                    <input type="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Номер телефону:</label>
+                    <input type="tel" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Повідомлення:</label>
+                    <textarea name="message" rows="4" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Відправити
+                </button>
+
+            </form>
+
+        </div>
     
+<button id="theme-toggle" style="position:fixed;top:20px;right:20px;z-index:1001;padding:10px;cursor:pointer;">
+Змінити тему
+</button>
+<script src="localStorage.js"></script>
+    
+
 </body>
-                </html>
+</html>
